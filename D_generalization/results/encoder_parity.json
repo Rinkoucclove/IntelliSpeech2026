@@ -1,0 +1,37 @@
+{
+  "revision": "0b5b8e868dd84f03fd87d01f9c4ff0f080fecfe8",
+  "device": "cpu",
+  "torch": "2.9.1+cpu",
+  "checks": [
+    {
+      "sample_id": "asvspoof2019:LA:LA_E_7338223",
+      "frames": 88,
+      "max_feature_abs_diff": 0.0001666545867919922,
+      "score_abs_diff": 1.71661376953125e-05
+    },
+    {
+      "sample_id": "asvspoof2019:LA:LA_E_8854996",
+      "frames": 131,
+      "max_feature_abs_diff": 8.821487426757812e-06,
+      "score_abs_diff": 9.5367431640625e-06
+    },
+    {
+      "sample_id": "asvspoof2019:LA:LA_E_9558857",
+      "frames": 182,
+      "max_feature_abs_diff": 6.556510925292969e-06,
+      "score_abs_diff": 1.52587890625e-05
+    },
+    {
+      "sample_id": "asvspoof2019:LA:LA_E_1525783",
+      "frames": 76,
+      "max_feature_abs_diff": 1.996755599975586e-05,
+      "score_abs_diff": 9.5367431640625e-06
+    },
+    {
+      "sample_id": "asvspoof2019:LA:LA_E_3890289",
+      "frames": 146,
+      "max_feature_abs_diff": 3.1113624572753906e-05,
+      "score_abs_diff": 1.049041748046875e-05
+    }
+  ]
+}

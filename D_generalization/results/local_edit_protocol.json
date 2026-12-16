@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "rate": 16000,
+  "ratios": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "hosts": 18,
+  "crossfade_ms": 10,
+  "controls": "Same host, position, fraction and splice procedure with bona fide donor.",
+  "selection": "Prefer same speaker ID, then nearest duration and stable ID. Donors may repeat. The LA384 test set has no verified aligned real-spoof pairs."
+}

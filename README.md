@@ -2,6 +2,10 @@
 
 This repository provides the overall framework for training and evaluating audio anti-spoofing systems proposed in ['AASIST: Audio Anti-Spoofing using Integrated Spectro-Temporal Graph Attention Networks'](https://arxiv.org/abs/2110.01200)
 
+### Course project results
+
+- [Member D: generalization and robustness](D_generalization/README.md) covers unseen generators, compression and signal perturbations, local edits, and ASVspoof 2021 LA/DF subsets. [Results CSV](D_generalization/generalization_results.csv) and [analysis](D_generalization/实验分析.md) describe the test sets and metric definitions.
+
 ### Getting started
 `requirements.txt` must be installed for execution. We state our experiment environment for those who prefer to simulate as similar as possible. 
 - Installing dependencies

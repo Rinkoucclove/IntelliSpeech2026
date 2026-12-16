@@ -1,0 +1,10 @@
+﻿experiment,dataset,condition,head,n_samples,n_bonafide,n_spoof,eer,eer_percent,auc,eer_delta_pp,auc_delta,predictions
+cross_dataset,ASVspoof2021-DF-subset,overall,mean_mlp,52,26,26,0.15384615384615385,15.384615384615385,0.9541420118343196,,,results/cross_dataset_df_predictions.csv
+cross_dataset,ASVspoof2021-DF-subset,high_m4a,mean_mlp,8,4,4,0.0,0.0,1.0,,,results/cross_dataset_df_predictions.csv
+cross_dataset,ASVspoof2021-DF-subset,high_mp3,mean_mlp,4,2,2,0.5,50.0,0.75,,,results/cross_dataset_df_predictions.csv
+cross_dataset,ASVspoof2021-DF-subset,high_ogg,mean_mlp,10,5,5,0.2,20.0,0.92,,,results/cross_dataset_df_predictions.csv
+cross_dataset,ASVspoof2021-DF-subset,low_mp3,mean_mlp,6,3,3,0.0,0.0,1.0,,,results/cross_dataset_df_predictions.csv
+cross_dataset,ASVspoof2021-DF-subset,low_ogg,mean_mlp,4,2,2,0.0,0.0,1.0,,,results/cross_dataset_df_predictions.csv
+cross_dataset,ASVspoof2021-DF-subset,mp3m4a,mean_mlp,10,5,5,0.0,0.0,1.0,,,results/cross_dataset_df_predictions.csv
+cross_dataset,ASVspoof2021-DF-subset,nocodec,mean_mlp,2,1,1,0.0,0.0,1.0,,,results/cross_dataset_df_predictions.csv
+cross_dataset,ASVspoof2021-DF-subset,oggm4a,mean_mlp,8,4,4,0.0,0.0,1.0,,,results/cross_dataset_df_predictions.csv

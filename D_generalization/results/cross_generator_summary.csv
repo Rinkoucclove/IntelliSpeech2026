@@ -1,0 +1,16 @@
+﻿experiment,dataset,condition,head,n_samples,n_bonafide,n_spoof,eer,eer_percent,auc,eer_delta_pp,auc_delta,predictions
+cross_generator,ASVspoof2019-LA384,unseen_all,mean_mlp,96,18,78,0.07692307692307687,7.692307692307687,0.9415954415954416,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A07,mean_mlp,32,18,14,0.05555555555555555,5.555555555555555,0.9642857142857143,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A08,mean_mlp,21,18,3,0.0,0.0,1.0,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A09,mean_mlp,22,18,4,0.05555555555555555,5.555555555555555,0.9444444444444444,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A10,mean_mlp,24,18,6,0.1111111111111111,11.11111111111111,0.9351851851851851,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A11,mean_mlp,21,18,3,0.05555555555555555,5.555555555555555,0.9444444444444444,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A12,mean_mlp,23,18,5,0.05555555555555555,5.555555555555555,0.9666666666666667,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A13,mean_mlp,21,18,3,0.0,0.0,1.0,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A14,mean_mlp,22,18,4,0.05555555555555555,5.555555555555555,0.986111111111111,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A15,mean_mlp,21,18,3,0.05555555555555555,5.555555555555555,0.9629629629629629,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A16,mean_mlp,27,18,9,0.11111111111111116,11.111111111111116,0.9382716049382716,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A17,mean_mlp,25,18,7,0.05555555555555555,5.555555555555555,0.9761904761904762,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A18,mean_mlp,26,18,8,0.05555555555555555,5.555555555555555,0.9861111111111112,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,A19,mean_mlp,27,18,9,0.33333333333333337,33.333333333333336,0.7654320987654321,,,results/cross_generator_predictions.csv
+cross_generator,ASVspoof2019-LA384,seen_dev_reference,mean_mlp,96,7,89,0.0449438202247191,4.49438202247191,0.9903691813804173,,,../C_to_D_LA384/results/evaluation/val_predictions.csv

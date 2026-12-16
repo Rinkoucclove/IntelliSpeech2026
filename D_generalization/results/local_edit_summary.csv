@@ -1,0 +1,7 @@
+﻿experiment,dataset,condition,head,n_samples,n_bonafide,n_spoof,eer,eer_percent,auc,eer_delta_pp,auc_delta,predictions
+local_edit,ASVspoof2019-LA384,edit_10pct,mean_linear,36,18,18,0.5,50.0,0.5740740740740741,,,results/local_edit_predictions.csv
+local_edit,ASVspoof2019-LA384,edit_10pct,segment_linear,36,18,18,0.4444444444444444,44.44444444444444,0.6759259259259259,,,results/local_edit_predictions.csv
+local_edit,ASVspoof2019-LA384,edit_25pct,mean_linear,36,18,18,0.3333333333333333,33.33333333333333,0.7438271604938272,,,results/local_edit_predictions.csv
+local_edit,ASVspoof2019-LA384,edit_25pct,segment_linear,36,18,18,0.2222222222222222,22.22222222222222,0.7993827160493827,,,results/local_edit_predictions.csv
+local_edit,ASVspoof2019-LA384,edit_50pct,mean_linear,36,18,18,0.2777777777777778,27.77777777777778,0.8333333333333333,,,results/local_edit_predictions.csv
+local_edit,ASVspoof2019-LA384,edit_50pct,segment_linear,36,18,18,0.2222222222222222,22.22222222222222,0.8487654320987654,,,results/local_edit_predictions.csv

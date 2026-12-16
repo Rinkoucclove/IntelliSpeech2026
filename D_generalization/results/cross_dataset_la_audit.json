@@ -1,0 +1,38 @@
+{
+  "archive": "https://zenodo.org/api/records/4837263/files/ASVspoof2021_LA_eval.tar.gz/content",
+  "archive_scope": "contiguous_prefix",
+  "prefix_bytes": 25165824,
+  "prefix_sha256": "1a6e034551cf89418a6d1c79b06ea5bae25557dd56b3c875b9d7b89320270787",
+  "audio_entries": 582,
+  "seed": 42,
+  "requested_per_class": 40,
+  "exclusions": {
+    "outside_official_eval": 104,
+    "overlap_train_dev": 4,
+    "eligible": 474,
+    "selected": 80
+  },
+  "sampling": "One clip per mapped source. Equal counts for both labels in each codec.",
+  "unique_train_dev_source_keys": 287,
+  "decoded_pcm_overlap": 0,
+  "codec_counts": {
+    "0": {
+      "alaw": 7,
+      "g722": 7,
+      "gsm": 7,
+      "none": 5,
+      "opus": 2,
+      "pstn": 6,
+      "ulaw": 6
+    },
+    "1": {
+      "alaw": 7,
+      "g722": 7,
+      "gsm": 7,
+      "none": 5,
+      "opus": 2,
+      "pstn": 6,
+      "ulaw": 6
+    }
+  }
+}

@@ -1,0 +1,9 @@
+﻿experiment,dataset,condition,head,n_samples,n_bonafide,n_spoof,eer,eer_percent,auc,eer_delta_pp,auc_delta,predictions
+cross_dataset,ASVspoof2021-LA-subset,overall,mean_mlp,80,40,40,0.17500000000000004,17.500000000000004,0.9125,,,results/cross_dataset_la_predictions.csv
+cross_dataset,ASVspoof2021-LA-subset,alaw,mean_mlp,14,7,7,0.0,0.0,1.0,,,results/cross_dataset_la_predictions.csv
+cross_dataset,ASVspoof2021-LA-subset,g722,mean_mlp,14,7,7,0.1428571428571429,14.28571428571429,0.9387755102040816,,,results/cross_dataset_la_predictions.csv
+cross_dataset,ASVspoof2021-LA-subset,gsm,mean_mlp,14,7,7,0.14285714285714285,14.285714285714285,0.9795918367346939,,,results/cross_dataset_la_predictions.csv
+cross_dataset,ASVspoof2021-LA-subset,none,mean_mlp,10,5,5,0.0,0.0,1.0,,,results/cross_dataset_la_predictions.csv
+cross_dataset,ASVspoof2021-LA-subset,opus,mean_mlp,4,2,2,0.0,0.0,1.0,,,results/cross_dataset_la_predictions.csv
+cross_dataset,ASVspoof2021-LA-subset,pstn,mean_mlp,12,6,6,0.16666666666666666,16.666666666666664,0.9444444444444445,,,results/cross_dataset_la_predictions.csv
+cross_dataset,ASVspoof2021-LA-subset,ulaw,mean_mlp,12,6,6,0.16666666666666666,16.666666666666664,0.9166666666666666,,,results/cross_dataset_la_predictions.csv

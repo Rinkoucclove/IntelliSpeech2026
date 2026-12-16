@@ -1,0 +1,38 @@
+{
+  "train_attacks": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+  ],
+  "dev_attacks": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+  ],
+  "test_attacks": [
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18",
+    "A19"
+  ],
+  "shared_source_ids": [],
+  "source_id_missing": 0,
+  "test_source_ids": 96,
+  "bonafide_pool_reused": 18,
+  "dev_reference": "Used to select the head. Dev and eval have different samples and speakers."
+}
