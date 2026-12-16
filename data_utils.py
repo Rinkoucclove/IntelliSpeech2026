@@ -9,9 +9,9 @@ __email__ = "tak@eurecom.fr, jeeweon.jung@navercorp.com"
 
 
 def genSpoof_list(dir_meta, is_train=False, is_eval=False):
-
-    d_meta = {}
-    file_list = []
+# 读取协议文件，提供音频文件名 key 和 标签信息 label，可直接遍历的文件列表file_list
+    d_meta = {} # 是个字典，key为音频文件名，value为标签信息，1表示bonafide，0表示spoof
+    file_list = [] # 是个列表，存储音频文件名 key
     with open(dir_meta, "r") as f:
         l_meta = f.readlines()
 
@@ -39,10 +39,10 @@ def genSpoof_list(dir_meta, is_train=False, is_eval=False):
 def pad(x, max_len=64600):
     x_len = x.shape[0]
     if x_len >= max_len:
-        return x[:max_len]
+        return x[:max_len]# 音频过长 截取前半部
     # need to pad
     num_repeats = int(max_len / x_len) + 1
-    padded_x = np.tile(x, (1, num_repeats))[:, :max_len][0]
+    padded_x = np.tile(x, (1, num_repeats))[:, :max_len][0] # 短音频重复 截取
     return padded_x
 
 
@@ -97,3 +97,19 @@ class Dataset_ASVspoof2019_devNeval(Dataset):
         X_pad = pad(X, self.cut)
         x_inp = Tensor(X_pad)
         return x_inp, key
+
+"""
+Dataset_ASVspoof2019_train: 训练集数据集类
+Dataset_ASVspoof2019_devNeval: 验证集和测试集数据集类
+Dataset 类 是 PyTorch 中用于处理数据的抽象类，
+描述： 1. 数据集大小 有多少条数据 2. 数据集的索引方式 通过索引获取数据
+用户可以继承该类并实现 __len__ 和 __getitem__ 方法，以便自定义数据集的加载和处理方式。
+前者返回数据条数，后者根据索引返回数据样本。
+
+data_utils.py 文件包含的内容有： 
+读取协议文件，
+提供音频文件名 key 和 标签信息 label，
+可直接遍历的文件列表file_list；
+对音频数据进行填充或截取，使其长度一致；
+两个数据集类 Dataset_ASVspoof2019_train 和 Dataset_ASVspoof2019_devNeval，用于训练集和验证/测试集的数据加载。
+"""
