@@ -1,0 +1,70 @@
+
+Loading weights:   0%|          | 0/248 [00:00<?, ?it/s]
+Loading weights: 100%|��������������������| 248/248 [00:00<00:00, 19330.75it/s]
+wavlm 16/384 stats {'hits': 0, 'misses': 16, 'encoder_constructions': 1, 'extractions': 16} seconds 7.3
+wavlm 32/384 stats {'hits': 0, 'misses': 32, 'encoder_constructions': 1, 'extractions': 32} seconds 13.3
+wavlm 48/384 stats {'hits': 0, 'misses': 48, 'encoder_constructions': 1, 'extractions': 48} seconds 19.4
+wavlm 64/384 stats {'hits': 0, 'misses': 64, 'encoder_constructions': 1, 'extractions': 64} seconds 24.8
+wavlm 80/384 stats {'hits': 0, 'misses': 80, 'encoder_constructions': 1, 'extractions': 80} seconds 30.1
+wavlm 96/384 stats {'hits': 0, 'misses': 96, 'encoder_constructions': 1, 'extractions': 96} seconds 35.7
+wavlm 112/384 stats {'hits': 0, 'misses': 112, 'encoder_constructions': 1, 'extractions': 112} seconds 40.9
+wavlm 128/384 stats {'hits': 0, 'misses': 128, 'encoder_constructions': 1, 'extractions': 128} seconds 46.1
+wavlm 144/384 stats {'hits': 0, 'misses': 144, 'encoder_constructions': 1, 'extractions': 144} seconds 51.9
+wavlm 160/384 stats {'hits': 0, 'misses': 160, 'encoder_constructions': 1, 'extractions': 160} seconds 57.4
+wavlm 176/384 stats {'hits': 0, 'misses': 176, 'encoder_constructions': 1, 'extractions': 176} seconds 63.8
+wavlm 192/384 stats {'hits': 0, 'misses': 192, 'encoder_constructions': 1, 'extractions': 192} seconds 69.8
+wavlm 208/384 stats {'hits': 0, 'misses': 208, 'encoder_constructions': 1, 'extractions': 208} seconds 76.1
+wavlm 224/384 stats {'hits': 0, 'misses': 224, 'encoder_constructions': 1, 'extractions': 224} seconds 82.1
+wavlm 240/384 stats {'hits': 0, 'misses': 240, 'encoder_constructions': 1, 'extractions': 240} seconds 88.0
+wavlm 256/384 stats {'hits': 0, 'misses': 256, 'encoder_constructions': 1, 'extractions': 256} seconds 93.4
+wavlm 272/384 stats {'hits': 0, 'misses': 272, 'encoder_constructions': 1, 'extractions': 272} seconds 99.2
+wavlm 288/384 stats {'hits': 0, 'misses': 288, 'encoder_constructions': 1, 'extractions': 288} seconds 105.3
+wavlm 304/384 stats {'hits': 0, 'misses': 304, 'encoder_constructions': 1, 'extractions': 304} seconds 109.9
+wavlm 320/384 stats {'hits': 0, 'misses': 320, 'encoder_constructions': 1, 'extractions': 320} seconds 114.3
+wavlm 336/384 stats {'hits': 0, 'misses': 336, 'encoder_constructions': 1, 'extractions': 336} seconds 119.1
+wavlm 352/384 stats {'hits': 0, 'misses': 352, 'encoder_constructions': 1, 'extractions': 352} seconds 125.2
+wavlm 368/384 stats {'hits': 0, 'misses': 368, 'encoder_constructions': 1, 'extractions': 368} seconds 132.1
+wavlm 384/384 stats {'hits': 0, 'misses': 384, 'encoder_constructions': 1, 'extractions': 384} seconds 137.5
+wavlm PASS: 384 cached; second-pass encoder forwards=0; valid frame range 36 499
+
+Loading weights:   0%|          | 0/211 [00:00<?, ?it/s]
+Loading weights: 100%|��������������������| 211/211 [00:00<00:00, 17339.98it/s]
+[transformers] Wav2Vec2Model LOAD REPORT from: facebook/wav2vec2-base
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+project_hid.bias             | UNEXPECTED |  | 
+project_hid.weight           | UNEXPECTED |  | 
+project_q.bias               | UNEXPECTED |  | 
+quantizer.weight_proj.weight | UNEXPECTED |  | 
+project_q.weight             | UNEXPECTED |  | 
+quantizer.weight_proj.bias   | UNEXPECTED |  | 
+quantizer.codevectors        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+wav2vec2 16/384 stats {'hits': 0, 'misses': 16, 'encoder_constructions': 1, 'extractions': 16} seconds 7.1
+wav2vec2 32/384 stats {'hits': 0, 'misses': 32, 'encoder_constructions': 1, 'extractions': 32} seconds 13.1
+wav2vec2 48/384 stats {'hits': 0, 'misses': 48, 'encoder_constructions': 1, 'extractions': 48} seconds 19.0
+wav2vec2 64/384 stats {'hits': 0, 'misses': 64, 'encoder_constructions': 1, 'extractions': 64} seconds 24.4
+wav2vec2 80/384 stats {'hits': 0, 'misses': 80, 'encoder_constructions': 1, 'extractions': 80} seconds 29.6
+wav2vec2 96/384 stats {'hits': 0, 'misses': 96, 'encoder_constructions': 1, 'extractions': 96} seconds 35.1
+wav2vec2 112/384 stats {'hits': 0, 'misses': 112, 'encoder_constructions': 1, 'extractions': 112} seconds 40.4
+wav2vec2 128/384 stats {'hits': 0, 'misses': 128, 'encoder_constructions': 1, 'extractions': 128} seconds 45.7
+wav2vec2 144/384 stats {'hits': 0, 'misses': 144, 'encoder_constructions': 1, 'extractions': 144} seconds 51.4
+wav2vec2 160/384 stats {'hits': 0, 'misses': 160, 'encoder_constructions': 1, 'extractions': 160} seconds 56.7
+wav2vec2 176/384 stats {'hits': 0, 'misses': 176, 'encoder_constructions': 1, 'extractions': 176} seconds 63.1
+wav2vec2 192/384 stats {'hits': 0, 'misses': 192, 'encoder_constructions': 1, 'extractions': 192} seconds 68.7
+wav2vec2 208/384 stats {'hits': 0, 'misses': 208, 'encoder_constructions': 1, 'extractions': 208} seconds 74.8
+wav2vec2 224/384 stats {'hits': 0, 'misses': 224, 'encoder_constructions': 1, 'extractions': 224} seconds 80.7
+wav2vec2 240/384 stats {'hits': 0, 'misses': 240, 'encoder_constructions': 1, 'extractions': 240} seconds 86.4
+wav2vec2 256/384 stats {'hits': 0, 'misses': 256, 'encoder_constructions': 1, 'extractions': 256} seconds 91.7
+wav2vec2 272/384 stats {'hits': 0, 'misses': 272, 'encoder_constructions': 1, 'extractions': 272} seconds 97.3
+wav2vec2 288/384 stats {'hits': 0, 'misses': 288, 'encoder_constructions': 1, 'extractions': 288} seconds 103.3
+wav2vec2 304/384 stats {'hits': 0, 'misses': 304, 'encoder_constructions': 1, 'extractions': 304} seconds 107.8
+wav2vec2 320/384 stats {'hits': 0, 'misses': 320, 'encoder_constructions': 1, 'extractions': 320} seconds 112.3
+wav2vec2 336/384 stats {'hits': 0, 'misses': 336, 'encoder_constructions': 1, 'extractions': 336} seconds 117.0
+wav2vec2 352/384 stats {'hits': 0, 'misses': 352, 'encoder_constructions': 1, 'extractions': 352} seconds 123.2
+wav2vec2 368/384 stats {'hits': 0, 'misses': 368, 'encoder_constructions': 1, 'extractions': 368} seconds 130.0
+wav2vec2 384/384 stats {'hits': 0, 'misses': 384, 'encoder_constructions': 1, 'extractions': 384} seconds 135.7
+wav2vec2 PASS: 384 cached; second-pass encoder forwards=0; valid frame range 36 499
+ALL PASS; report: D:\speech deepfake detection\la384_cache_results.json

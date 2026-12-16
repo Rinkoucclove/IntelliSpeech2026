@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "n_samples": 384,
+  "check_audio": true,
+  "source_disjoint_status": "verified_metadata_only",
+  "audio_status": "checked",
+  "counts": {
+    "label": {
+      "1": 346,
+      "0": 38
+    },
+    "dataset": {
+      "asvspoof2019": 384
+    },
+    "split": {
+      "train": 192,
+      "val": 96,
+      "test": 96
+    },
+    "generator": {
+      "asvspoof:A06": 53,
+      "asvspoof:A03": 38,
+      "asvspoof:A04": 37,
+      "asvspoof:A05": 46,
+      "asvspoof:A02": 50,
+      "bonafide": 38,
+      "asvspoof:A01": 44,
+      "asvspoof:A07": 14,
+      "asvspoof:A10": 6,
+      "asvspoof:A19": 9,
+      "asvspoof:A12": 5,
+      "asvspoof:A15": 3,
+      "asvspoof:A17": 7,
+      "asvspoof:A16": 9,
+      "asvspoof:A08": 3,
+      "asvspoof:A18": 8,
+      "asvspoof:A09": 4,
+      "asvspoof:A11": 3,
+      "asvspoof:A13": 3,
+      "asvspoof:A14": 4
+    },
+    "codec": {
+      "unknown": 384
+    }
+  },
+  "audio_summary": {
+    "readable_samples": 384,
+    "original_sample_rates": {
+      "16000": 384
+    },
+    "total_seconds": 1317.5430625000001,
+    "min_seconds": 0.729625,
+    "max_seconds": 9.9951875
+  },
+  "issues": [],
+  "warnings": [],
+  "limitation": "Exact decoded-PCM duplicates only; re-encoded/trimmed variants require trusted source mappings."
+}

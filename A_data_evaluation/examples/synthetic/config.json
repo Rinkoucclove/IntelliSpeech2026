@@ -1,0 +1,92 @@
+{
+  "data_kind": "synthetic",
+  "roots": {
+    "demo": "synthetic_audio"
+  },
+  "sources": [
+    {
+      "type": "asvspoof2019",
+      "root_key": "demo",
+      "track": "LA",
+      "partition": "train",
+      "protocol": "asv19/train/keys.txt",
+      "audio_dir": "asv19/train/flac"
+    },
+    {
+      "type": "asvspoof2019",
+      "root_key": "demo",
+      "track": "LA",
+      "partition": "dev",
+      "protocol": "asv19/dev/keys.txt",
+      "audio_dir": "asv19/dev/flac"
+    },
+    {
+      "type": "asvspoof2019",
+      "root_key": "demo",
+      "track": "LA",
+      "partition": "eval",
+      "protocol": "asv19/eval/keys.txt",
+      "audio_dir": "asv19/eval/flac"
+    },
+    {
+      "type": "asvspoof2021",
+      "root_key": "demo",
+      "track": "LA",
+      "protocol": "asv21/LA/keys.txt",
+      "audio_dir": "asv21/LA/flac"
+    },
+    {
+      "type": "asvspoof2021",
+      "root_key": "demo",
+      "track": "DF",
+      "protocol": "asv21/DF/keys.txt",
+      "audio_dir": "asv21/DF/flac"
+    },
+    {
+      "type": "wavefake",
+      "root_key": "demo",
+      "directories": [
+        {
+          "name": "bonafide",
+          "audio_dir": "wavefake/bonafide",
+          "label": "bonafide",
+          "generator": "bonafide",
+          "source_corpus": "synthetic_ljspeech",
+          "source_pattern": "(LJ\\d+-\\d+)",
+          "speaker_id": "synthetic_single_speaker",
+          "codec": "PCM"
+        },
+        {
+          "name": "g1",
+          "audio_dir": "wavefake/g1",
+          "label": "spoof",
+          "generator": "g1",
+          "source_corpus": "synthetic_ljspeech",
+          "source_pattern": "(LJ\\d+-\\d+)",
+          "speaker_id": "synthetic_single_speaker",
+          "codec": "PCM"
+        },
+        {
+          "name": "g2",
+          "audio_dir": "wavefake/g2",
+          "label": "spoof",
+          "generator": "g2",
+          "source_corpus": "synthetic_ljspeech",
+          "source_pattern": "(LJ\\d+-\\d+)",
+          "speaker_id": "synthetic_single_speaker",
+          "codec": "PCM"
+        },
+        {
+          "name": "g3",
+          "audio_dir": "wavefake/g3",
+          "label": "spoof",
+          "generator": "g3",
+          "source_corpus": "synthetic_ljspeech",
+          "source_pattern": "(LJ\\d+-\\d+)",
+          "speaker_id": "synthetic_single_speaker",
+          "codec": "PCM"
+        }
+      ]
+    }
+  ]
+}

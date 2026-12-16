@@ -1,0 +1,7 @@
+sample_id,score,probability
+asvspoof2021:DF:DF_eval_1,0.9,0.9
+asvspoof2021:DF:DF_eval_0,0.1,0.1
+asvspoof2021:LA:LA_eval_1,0.9,0.9
+asvspoof2021:LA:LA_eval_0,0.1,0.1
+asvspoof2019:LA:LA_eval_1,0.9,0.9
+asvspoof2019:LA:LA_eval_0,0.1,0.1

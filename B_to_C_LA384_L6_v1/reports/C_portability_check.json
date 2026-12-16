@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "sha256_files_verified": 1188,
+  "split_counts": {
+    "wavlm": {
+      "train": 192,
+      "val": 96,
+      "test": 96
+    },
+    "wav2vec2": {
+      "train": 192,
+      "val": 96,
+      "test": 96
+    }
+  },
+  "portable_relative_paths": true,
+  "encoders_or_hf_imported": false,
+  "linear_backward_pass": true,
+  "trained_classifier": false,
+  "tested_torch": "2.15.0+cpu",
+  "tested_python": "3.11.18"
+}

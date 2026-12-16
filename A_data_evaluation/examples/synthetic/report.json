@@ -1,0 +1,277 @@
+{
+  "synthetic_only": true,
+  "formal_datasets_verified": false,
+  "explanation": "Tone/noise fixtures and invented scores verify software only; not speech or model performance.",
+  "adapters": [
+    "asvspoof2019",
+    "asvspoof2021_LA",
+    "asvspoof2021_DF",
+    "wavefake"
+  ],
+  "n_samples": 130,
+  "batch_shape": [
+    4,
+    956
+  ],
+  "used_pytorch": true,
+  "audit": {
+    "ok": true,
+    "n_samples": 130,
+    "check_audio": true,
+    "source_disjoint_status": "unverified",
+    "audio_status": "checked",
+    "counts": {
+      "label": {
+        "0": 35,
+        "1": 95
+      },
+      "dataset": {
+        "asvspoof2019": 6,
+        "asvspoof2021": 4,
+        "wavefake": 120
+      },
+      "split": {
+        "train": 2,
+        "val": 2,
+        "test": 6,
+        "unassigned": 120
+      },
+      "generator": {
+        "bonafide": 35,
+        "asvspoof:A01": 3,
+        "asvspoof:A14": 2,
+        "g1": 30,
+        "g2": 30,
+        "g3": 30
+      },
+      "codec": {
+        "unknown": 6,
+        "none": 2,
+        "nocodec": 2,
+        "PCM": 120
+      }
+    },
+    "audio_summary": {
+      "readable_samples": 130,
+      "original_sample_rates": {
+        "16000": 10,
+        "22050": 120
+      },
+      "total_seconds": 8.478497874149662,
+      "min_seconds": 0.046848072562358276,
+      "max_seconds": 0.08462585034013606
+    },
+    "issues": [],
+    "warnings": [
+      {
+        "code": "unknown_sources",
+        "count": 10
+      }
+    ],
+    "limitation": "Exact decoded-PCM duplicates only; re-encoded/trimmed variants require trusted source mappings."
+  },
+  "custom_split_audit": {
+    "ok": true,
+    "n_samples": 60,
+    "check_audio": true,
+    "source_disjoint_status": "verified_metadata_only",
+    "audio_status": "checked",
+    "counts": {
+      "label": {
+        "0": 30,
+        "1": 30
+      },
+      "dataset": {
+        "wavefake": 60
+      },
+      "split": {
+        "train": 44,
+        "val": 8,
+        "test": 8
+      },
+      "generator": {
+        "bonafide": 30,
+        "g1": 22,
+        "g2": 4,
+        "g3": 4
+      },
+      "codec": {
+        "PCM": 60
+      }
+    },
+    "audio_summary": {
+      "readable_samples": 60,
+      "original_sample_rates": {
+        "22050": 60
+      },
+      "total_seconds": 3.4870748299319723,
+      "min_seconds": 0.046848072562358276,
+      "max_seconds": 0.08240362811791384
+    },
+    "issues": [],
+    "warnings": [
+      {
+        "code": "speaker_overlap",
+        "key": "synthetic_single_speaker",
+        "splits": [
+          "test",
+          "train",
+          "val"
+        ]
+      }
+    ],
+    "limitation": "Exact decoded-PCM duplicates only; re-encoded/trimmed variants require trusted source mappings."
+  },
+  "custom_split_retained": 60,
+  "custom_split_excluded": 60,
+  "metrics": {
+    "score_direction": "higher_is_spoof",
+    "input_score_direction": "spoof",
+    "probability_direction": "P(spoof)",
+    "overall": {
+      "n_samples": 6,
+      "n_bonafide": 3,
+      "n_spoof": 3,
+      "eer": 0.0,
+      "eer_percent": 0.0,
+      "auc": 1.0,
+      "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+      "brier": 0.009999999999999998,
+      "ece": 0.1,
+      "ece_bins": 10,
+      "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+    },
+    "by_dataset": {
+      "asvspoof2019/LA/test": {
+        "status": "ok",
+        "n_samples": 2,
+        "n_bonafide": 1,
+        "n_spoof": 1,
+        "eer": 0.0,
+        "eer_percent": 0.0,
+        "auc": 1.0,
+        "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+        "brier": 0.009999999999999998,
+        "ece": 0.09999999999999999,
+        "ece_bins": 10,
+        "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+      },
+      "asvspoof2021/DF/test": {
+        "status": "ok",
+        "n_samples": 2,
+        "n_bonafide": 1,
+        "n_spoof": 1,
+        "eer": 0.0,
+        "eer_percent": 0.0,
+        "auc": 1.0,
+        "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+        "brier": 0.009999999999999998,
+        "ece": 0.09999999999999999,
+        "ece_bins": 10,
+        "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+      },
+      "asvspoof2021/LA/test": {
+        "status": "ok",
+        "n_samples": 2,
+        "n_bonafide": 1,
+        "n_spoof": 1,
+        "eer": 0.0,
+        "eer_percent": 0.0,
+        "auc": 1.0,
+        "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+        "brier": 0.009999999999999998,
+        "ece": 0.09999999999999999,
+        "ece_bins": 10,
+        "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+      }
+    },
+    "by_generator": {
+      "asvspoof2019/LA/test/asvspoof:A01": {
+        "status": "ok",
+        "n_samples": 2,
+        "n_bonafide": 1,
+        "n_spoof": 1,
+        "eer": 0.0,
+        "eer_percent": 0.0,
+        "auc": 1.0,
+        "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+        "brier": 0.009999999999999998,
+        "ece": 0.09999999999999999,
+        "ece_bins": 10,
+        "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+      },
+      "asvspoof2021/DF/test/asvspoof:A14": {
+        "status": "ok",
+        "n_samples": 2,
+        "n_bonafide": 1,
+        "n_spoof": 1,
+        "eer": 0.0,
+        "eer_percent": 0.0,
+        "auc": 1.0,
+        "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+        "brier": 0.009999999999999998,
+        "ece": 0.09999999999999999,
+        "ece_bins": 10,
+        "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+      },
+      "asvspoof2021/LA/test/asvspoof:A14": {
+        "status": "ok",
+        "n_samples": 2,
+        "n_bonafide": 1,
+        "n_spoof": 1,
+        "eer": 0.0,
+        "eer_percent": 0.0,
+        "auc": 1.0,
+        "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+        "brier": 0.009999999999999998,
+        "ece": 0.09999999999999999,
+        "ece_bins": 10,
+        "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+      }
+    },
+    "by_codec": {
+      "asvspoof2019/LA/test/unknown": {
+        "status": "ok",
+        "n_samples": 2,
+        "n_bonafide": 1,
+        "n_spoof": 1,
+        "eer": 0.0,
+        "eer_percent": 0.0,
+        "auc": 1.0,
+        "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+        "brier": 0.009999999999999998,
+        "ece": 0.09999999999999999,
+        "ece_bins": 10,
+        "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+      },
+      "asvspoof2021/DF/test/nocodec": {
+        "status": "ok",
+        "n_samples": 2,
+        "n_bonafide": 1,
+        "n_spoof": 1,
+        "eer": 0.0,
+        "eer_percent": 0.0,
+        "auc": 1.0,
+        "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+        "brier": 0.009999999999999998,
+        "ece": 0.09999999999999999,
+        "ece_bins": 10,
+        "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+      },
+      "asvspoof2021/LA/test/none": {
+        "status": "ok",
+        "n_samples": 2,
+        "n_bonafide": 1,
+        "n_spoof": 1,
+        "eer": 0.0,
+        "eer_percent": 0.0,
+        "auc": 1.0,
+        "eer_method": "distinct-score ROC, linear FPR/FNR crossing",
+        "brier": 0.009999999999999998,
+        "ece": 0.09999999999999999,
+        "ece_bins": 10,
+        "ece_definition": "equal-width P(spoof) bins; abs(mean probability - spoof frequency); empty bins ignored"
+      }
+    }
+  }
+}

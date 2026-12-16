@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "archive_sha256": "1feefd2a2ed5d60e71cd89aea51aca42354f6ce1a30f38908b8f80142398b240",
+  "sha256_entries_verified": 404,
+  "audio_decoded": 384,
+  "data_dir": "D:\\speech deepfake detection\\data\\LA384-v1\\A_LA2019",
+  "split_counts": {
+    "train": {
+      "total": 192,
+      "bonafide": 13,
+      "spoof": 179
+    },
+    "val": {
+      "total": 96,
+      "bonafide": 7,
+      "spoof": 89
+    },
+    "test": {
+      "total": 96,
+      "bonafide": 18,
+      "spoof": 78
+    }
+  },
+  "sample_rate": 16000,
+  "channels": 1,
+  "total_seconds": 1317.5430625000001,
+  "min_seconds": 0.729625,
+  "max_seconds": 9.9951875,
+  "real_audio_chain_pending": false
+}

@@ -1,0 +1,35 @@
+{
+  "roots": {
+    "asv2019": "../LA"
+  },
+  "data_kind": "official_subset",
+  "sources": [
+    {
+      "type": "asvspoof2019",
+      "track": "LA",
+      "root_key": "asv2019",
+      "partition": "train",
+      "protocol": "train.cm.txt",
+      "audio_dir": "ASVspoof2019_LA_train/flac",
+      "source_map": "source_map.csv"
+    },
+    {
+      "type": "asvspoof2019",
+      "track": "LA",
+      "root_key": "asv2019",
+      "partition": "dev",
+      "protocol": "dev.cm.txt",
+      "audio_dir": "ASVspoof2019_LA_dev/flac",
+      "source_map": "source_map.csv"
+    },
+    {
+      "type": "asvspoof2019",
+      "track": "LA",
+      "root_key": "asv2019",
+      "partition": "eval",
+      "protocol": "eval.cm.txt",
+      "audio_dir": "ASVspoof2019_LA_eval/flac",
+      "source_map": "source_map.csv"
+    }
+  ]
+}

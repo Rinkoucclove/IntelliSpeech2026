@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-05",
+  "delivery": "A data & evaluation standalone handoff",
+  "python": "3.12.16",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "torch": "2.15.0",
+    "pytest": "9.2.0"
+  },
+  "tests": {
+    "tests": 46,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "compileall": "passed",
+  "demo": {
+    "synthetic_only": true,
+    "formal_datasets_verified": false,
+    "n_samples": 130,
+    "batch_shape": [
+      4,
+      956
+    ],
+    "used_pytorch": true,
+    "custom_split_retained": 60,
+    "custom_split_excluded": 60
+  },
+  "synthetic_audio_audit_ok": true,
+  "synthetic_split_audit_ok": true,
+  "official_2021_metadata": {
+    "LA": {
+      "archive_sha256": "e6eb0889404dc27d568a5a65fd7aeb9cf0538784664f0c3f2996eb9b1ea242b4",
+      "archive_md5": "f052cc2ed276745afa3b5198665d3b26",
+      "metadata_sha256": "6cc64a94d74c3c749a4ad8f5e377d0f46ed221477cfe3585996d8b550548bba8",
+      "n_rows": 181566,
+      "subset_counts": {
+        "eval": 148176,
+        "progress": 16464,
+        "hidden": 16926
+      },
+      "column_counts": {
+        "8": 181566
+      },
+      "eval_labels": {
+        "spoof": 133360,
+        "bonafide": 14816
+      },
+      "parser_status": "passed",
+      "default_selected_rows": 148176,
+      "parsed_labels": {
+        "spoof": 133360,
+        "bonafide": 14816
+      },
+      "elapsed_seconds": 0.887,
+      "audio_files_checked": false
+    },
+    "DF": {
+      "archive_sha256": "426f93e1cdaf507bf36c355c00c0567137ba1fe8bc177b17281eeae6f4d870a6",
+      "archive_md5": "dabbc5628de4fcef53036c99ac7ab93a",
+      "metadata_sha256": "70e0e7d5964562cb0166e79143f73beaeaf77ee18e799fa4156355a57006d800",
+      "n_rows": 611829,
+      "subset_counts": {
+        "progress": 59325,
+        "eval": 533928,
+        "hidden": 18576
+      },
+      "column_counts": {
+        "13": 611829
+      },
+      "eval_labels": {
+        "spoof": 519059,
+        "bonafide": 14869
+      },
+      "parser_status": "passed",
+      "default_selected_rows": 533928,
+      "parsed_labels": {
+        "spoof": 519059,
+        "bonafide": 14869
+      },
+      "elapsed_seconds": 3.445,
+      "audio_files_checked": false
+    },
+    "scope": "Official metadata parsing and default eval filtering only; no official audio or model scores verified."
+  },
+  "real_audio_verified": false,
+  "real_model_experiments_run": false,
+  "not_completed": [
+    "Full official audio download and integrity audit",
+    "Real-data WaveFake filename/source-map verification",
+    "Trusted ASVspoof source mappings across editions",
+    "Real model predictions and experiment performance"
+  ],
+  "review_status": "Independent read-only review completed; three reproduced findings fixed with regression tests; no additional blocker reported.",
+  "notes": [
+    "Synthetic scores test software only; not research performance.",
+    "EER uses interpolated distinct-score ROC, not official discrete approximation."
+  ],
+  "review_fixes": [
+    "Trusted source_map takes precedence",
+    "Official column semantics validated against complete official 2021 keys",
+    "Raw labels validated without integer truncation"
+  ],
+  "numpy_only_demo": "passed",
+  "archive_extraction_test": {
+    "tests": 46,
+    "failures": 0,
+    "errors": 0,
+    "result": "passed"
+  },
+  "archive_crc_check": "passed"
+}

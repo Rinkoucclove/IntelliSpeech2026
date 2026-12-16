@@ -1,0 +1,20 @@
+{
+  "protocol": {
+    "train_generators": [
+      "g1"
+    ],
+    "val_generators": [
+      "g2"
+    ],
+    "test_generators": [
+      "g3"
+    ],
+    "seed": 42
+  },
+  "input_samples": 120,
+  "retained_samples": 60,
+  "excluded_samples": 60,
+  "input_sha256": "6f08c19b57f7edddb9be30d3f2935c612bec6a30ca08ba95f98d2fa6b17ab293",
+  "output_sha256": "adda518ae5bcebf513af97323ac6e17c814bc4772145629a92dcd7fd167aa847",
+  "policy": "source groups first; generator filtering second; no per-file random split"
+}

@@ -1,0 +1,1 @@
+experiment_id,owner,code_version,backbone,checkpoint,pooling,classifier,manifest,manifest_sha256,protocol_version,dataset,track,split,generators,codec,compression_parameters,target_sr,max_samples,crop_policy,loss,optimizer,learning_rate,batch_size,weight_decay,random_seed,eer_method,eer_percent,auc,ece,brier,conclusion

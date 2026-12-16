@@ -1,0 +1,6 @@
+S21_DF_eval_0 DF_eval_0 nocodec asvspoof - bonafide notrim eval bonafide - - - -
+S21_DF_eval_1 DF_eval_1 nocodec asvspoof A14 spoof notrim eval traditional_vocoder - - - -
+S21_DF_progress_0 DF_progress_0 nocodec asvspoof - bonafide notrim progress bonafide - - - -
+S21_DF_progress_1 DF_progress_1 nocodec asvspoof A14 spoof notrim progress traditional_vocoder - - - -
+S21_DF_hidden_0 DF_hidden_0 nocodec asvspoof - bonafide notrim hidden bonafide - - - -
+S21_DF_hidden_1 DF_hidden_1 nocodec asvspoof A14 spoof notrim hidden traditional_vocoder - - - -

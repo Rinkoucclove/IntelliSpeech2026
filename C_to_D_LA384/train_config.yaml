@@ -1,0 +1,23 @@
+{
+  "models": ["wavlm","wav2vec2"],
+  "seeds": [42, 43, 44],
+  "epochs": 30, "patience": 6, "hidden": 128,
+  "base": {"pooling":"mean", "classifier":"linear", "lr":0.001,
+           "batch_size":32, "weight_decay":0.01, "optimizer":"AdamW",
+           "loss":"weighted_ce", "sampling":"shuffle"},
+  "experiments": {
+    "mean_linear": {},
+    "mean_mlp": {"classifier":"mlp"},
+    "stats_linear": {"pooling":"stats"},
+    "stats_mlp": {"pooling":"stats","classifier":"mlp"},
+    "attention_linear": {"pooling":"attention"},
+    "attention_mlp": {"pooling":"attention","classifier":"mlp"},
+    "segment_linear": {"pooling":"segment"},
+    "unweighted": {"loss":"ce"},
+    "resample": {"sampling":"balanced","loss":"ce"},
+    "adam": {"optimizer":"Adam"},
+    "low_lr": {"lr":0.0003},
+    "small_batch": {"batch_size":16},
+    "no_decay": {"weight_decay":0.0}
+  }
+}

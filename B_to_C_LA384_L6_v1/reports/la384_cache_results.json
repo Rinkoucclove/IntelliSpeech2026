@@ -1,0 +1,254 @@
+{
+  "dataset": "LA384-v1",
+  "source": "official_subset",
+  "status": "PASS",
+  "layer": 6,
+  "device": "cpu",
+  "threads": 4,
+  "preprocessing_version": "mono16k-checkpoint-processor-individual-forward-v1|LA384-v1;full-length;no-crop",
+  "models": {
+    "wavlm": {
+      "status": "PASS",
+      "checkpoint": "microsoft/wavlm-base",
+      "cache_directory": "D:\\speech deepfake detection\\feature_cache_LA384_v1\\8bb71f663fc9a77ab45bef38364dc44cf9aae8fc97426100f917e3368aba930e",
+      "cache_index": "D:\\speech deepfake detection\\feature_cache_LA384_v1\\8bb71f663fc9a77ab45bef38364dc44cf9aae8fc97426100f917e3368aba930e\\index.json",
+      "manifest_sha256": "46fdae94bf9b7d0f701b088d20677f67da83127e0372f1a77685778c8601df7a",
+      "cache_identity": {
+        "schema": 1,
+        "checkpoint": "microsoft/wavlm-base",
+        "checkpoint_revision": "efa81aae7ff777e464159e0f877d54eac5b84f81",
+        "model_config_sha256": "cfed33769f4e9ba561b6dee7e37f86e8d7cbef28543515b18d950ceb0f5637f9",
+        "layer": 6,
+        "preprocessing_version": "mono16k-checkpoint-processor-individual-forward-v1|LA384-v1;full-length;no-crop",
+        "preprocessor_config_sha256": "99272fe8ccfab114b68b478681ea47ee3a1ce62bb788cb92dd6e4f69fb1f1da2",
+        "extraction_source_sha256": "55724544eacad1d20b8f0915d19fc558ba7e9e4515549e1357287e8915f5a366",
+        "versions": {
+          "torch": "2.15.0+cpu",
+          "transformers": "5.23.0",
+          "soundfile": "0.14.0"
+        }
+      },
+      "samples": 384,
+      "first_pass_stats": {
+        "hits": 0,
+        "misses": 384,
+        "encoder_constructions": 1,
+        "extractions": 384
+      },
+      "first_pass_encoder_forwards": 384,
+      "second_pass_stats": {
+        "hits": 384,
+        "misses": 0,
+        "encoder_constructions": 0,
+        "extractions": 0
+      },
+      "cache_hit_encoder_forwards": 0,
+      "all_cached_tensors_exactly_equal": true,
+      "finite_and_zero_padding_pass": true,
+      "reordered_duplicate_ids_pass": true,
+      "live_reference_checks": [
+        {
+          "sample_id": "asvspoof2019:LA:LA_D_2776056",
+          "valid_frames": 222,
+          "max_abs_diff": 0.0
+        },
+        {
+          "sample_id": "asvspoof2019:LA:LA_E_6031855",
+          "valid_frames": 499,
+          "max_abs_diff": 0.0
+        },
+        {
+          "sample_id": "asvspoof2019:LA:LA_E_7338223",
+          "valid_frames": 88,
+          "max_abs_diff": 0.0
+        },
+        {
+          "sample_id": "asvspoof2019:LA:LA_T_3653923",
+          "valid_frames": 148,
+          "max_abs_diff": 0.0
+        },
+        {
+          "sample_id": "asvspoof2019:LA:LA_T_8230948",
+          "valid_frames": 36,
+          "max_abs_diff": 0.0
+        }
+      ],
+      "valid_frames_min": 36,
+      "valid_frames_max": 499,
+      "feature_bytes": 201467904,
+      "splits": {
+        "train": {
+          "samples": 192,
+          "max_batch_shape": [
+            8,
+            432,
+            768
+          ],
+          "bonafide": 13,
+          "spoof": 179,
+          "frame_sum": 33324,
+          "id_label_order_pass": true
+        },
+        "val": {
+          "samples": 96,
+          "max_batch_shape": [
+            8,
+            438,
+            768
+          ],
+          "bonafide": 7,
+          "spoof": 89,
+          "frame_sum": 17084,
+          "id_label_order_pass": true
+        },
+        "test": {
+          "samples": 96,
+          "max_batch_shape": [
+            8,
+            499,
+            768
+          ],
+          "bonafide": 18,
+          "spoof": 78,
+          "frame_sum": 15174,
+          "id_label_order_pass": true
+        }
+      },
+      "elapsed_seconds": 146.32021269999677,
+      "parameters_frozen": true,
+      "model_eval": true,
+      "loading_info": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      }
+    },
+    "wav2vec2": {
+      "status": "PASS",
+      "checkpoint": "facebook/wav2vec2-base",
+      "cache_directory": "D:\\speech deepfake detection\\feature_cache_LA384_v1\\882b0b32a8e57e7b682427f0ffe2459762edc98ab16ca19691e03c02be8ddb33",
+      "cache_index": "D:\\speech deepfake detection\\feature_cache_LA384_v1\\882b0b32a8e57e7b682427f0ffe2459762edc98ab16ca19691e03c02be8ddb33\\index.json",
+      "manifest_sha256": "46fdae94bf9b7d0f701b088d20677f67da83127e0372f1a77685778c8601df7a",
+      "cache_identity": {
+        "schema": 1,
+        "checkpoint": "facebook/wav2vec2-base",
+        "checkpoint_revision": "0b5b8e868dd84f03fd87d01f9c4ff0f080fecfe8",
+        "model_config_sha256": "4937977e24d12d1bba70cdce8709c3c04807a8e4ae8ddac4229c48c436ae99ae",
+        "layer": 6,
+        "preprocessing_version": "mono16k-checkpoint-processor-individual-forward-v1|LA384-v1;full-length;no-crop",
+        "preprocessor_config_sha256": "b225d617c025463b9e157e06afea8b90dc7078fc70b013c533328423e0486b4a",
+        "extraction_source_sha256": "55724544eacad1d20b8f0915d19fc558ba7e9e4515549e1357287e8915f5a366",
+        "versions": {
+          "torch": "2.15.0+cpu",
+          "transformers": "5.23.0",
+          "soundfile": "0.14.0"
+        }
+      },
+      "samples": 384,
+      "first_pass_stats": {
+        "hits": 0,
+        "misses": 384,
+        "encoder_constructions": 1,
+        "extractions": 384
+      },
+      "first_pass_encoder_forwards": 384,
+      "second_pass_stats": {
+        "hits": 384,
+        "misses": 0,
+        "encoder_constructions": 0,
+        "extractions": 0
+      },
+      "cache_hit_encoder_forwards": 0,
+      "all_cached_tensors_exactly_equal": true,
+      "finite_and_zero_padding_pass": true,
+      "reordered_duplicate_ids_pass": true,
+      "live_reference_checks": [
+        {
+          "sample_id": "asvspoof2019:LA:LA_D_2776056",
+          "valid_frames": 222,
+          "max_abs_diff": 0.0
+        },
+        {
+          "sample_id": "asvspoof2019:LA:LA_E_6031855",
+          "valid_frames": 499,
+          "max_abs_diff": 0.0
+        },
+        {
+          "sample_id": "asvspoof2019:LA:LA_E_7338223",
+          "valid_frames": 88,
+          "max_abs_diff": 0.0
+        },
+        {
+          "sample_id": "asvspoof2019:LA:LA_T_3653923",
+          "valid_frames": 148,
+          "max_abs_diff": 0.0
+        },
+        {
+          "sample_id": "asvspoof2019:LA:LA_T_8230948",
+          "valid_frames": 36,
+          "max_abs_diff": 0.0
+        }
+      ],
+      "valid_frames_min": 36,
+      "valid_frames_max": 499,
+      "feature_bytes": 201467904,
+      "splits": {
+        "train": {
+          "samples": 192,
+          "max_batch_shape": [
+            8,
+            432,
+            768
+          ],
+          "bonafide": 13,
+          "spoof": 179,
+          "frame_sum": 33324,
+          "id_label_order_pass": true
+        },
+        "val": {
+          "samples": 96,
+          "max_batch_shape": [
+            8,
+            438,
+            768
+          ],
+          "bonafide": 7,
+          "spoof": 89,
+          "frame_sum": 17084,
+          "id_label_order_pass": true
+        },
+        "test": {
+          "samples": 96,
+          "max_batch_shape": [
+            8,
+            499,
+            768
+          ],
+          "bonafide": 18,
+          "spoof": 78,
+          "frame_sum": 15174,
+          "id_label_order_pass": true
+        }
+      },
+      "elapsed_seconds": 144.55236249999143,
+      "parameters_frozen": true,
+      "model_eval": true,
+      "loading_info": {
+        "missing_keys": [],
+        "unexpected_keys": [
+          "project_hid.bias",
+          "project_hid.weight",
+          "project_q.bias",
+          "project_q.weight",
+          "quantizer.codevectors",
+          "quantizer.weight_proj.bias",
+          "quantizer.weight_proj.weight"
+        ],
+        "mismatched_keys": [],
+        "error_msgs": []
+      }
+    }
+  },
+  "scope": "Frozen feature extraction and cache handoff; no classifier training or EER/AUC"
+}

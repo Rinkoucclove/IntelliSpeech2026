@@ -1,0 +1,17 @@
+{
+  "winner": {
+    "model": "wav2vec2",
+    "experiment": "mean_mlp",
+    "params": 98690,
+    "val_auc_mean": 0.9914392723381487,
+    "val_auc_sd": 0.0018534519075108233,
+    "val_eer_mean": 0.044943820224719086,
+    "val_eer_sd": 0.0
+  },
+  "run_ids": [
+    "wav2vec2_mean_mlp_42",
+    "wav2vec2_mean_mlp_43",
+    "wav2vec2_mean_mlp_44"
+  ],
+  "rule": "Max mean validation AUC, then min mean validation EER, then fewer parameters, then config order."
+}

@@ -1,0 +1,12 @@
+{
+  "train_generators": [
+    "g1"
+  ],
+  "val_generators": [
+    "g2"
+  ],
+  "test_generators": [
+    "g3"
+  ],
+  "seed": 42
+}

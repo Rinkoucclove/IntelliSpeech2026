@@ -1,0 +1,22 @@
+{
+  "data_kind": "real_unverified",
+  "roots": {
+    "asv2019": "/data/ASVspoof2019/LA",
+    "asv2021_la": "/data/ASVspoof2021_LA",
+    "asv2021_df": "/data/ASVspoof2021_DF",
+    "wavefake": "/data/wavefake_and_reference"
+  },
+  "sources": [
+    {"type": "asvspoof2019", "root_key": "asv2019", "track": "LA", "partition": "train", "protocol": "ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.train.trn.txt", "audio_dir": "ASVspoof2019_LA_train/flac"},
+    {"type": "asvspoof2019", "root_key": "asv2019", "track": "LA", "partition": "dev", "protocol": "ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.dev.trl.txt", "audio_dir": "ASVspoof2019_LA_dev/flac"},
+    {"type": "asvspoof2019", "root_key": "asv2019", "track": "LA", "partition": "eval", "protocol": "ASVspoof2019_LA_cm_protocols/ASVspoof2019.LA.cm.eval.trl.txt", "audio_dir": "ASVspoof2019_LA_eval/flac"},
+    {"type": "asvspoof2021", "root_key": "asv2021_la", "track": "LA", "protocol": "keys/LA/CM/trial_metadata.txt", "audio_dir": "flac", "subsets": ["eval"]},
+    {"type": "asvspoof2021", "root_key": "asv2021_df", "track": "DF", "protocol": "keys/DF/CM/trial_metadata.txt", "audio_dir": "flac", "subsets": ["eval"]},
+    {"type": "wavefake", "root_key": "wavefake", "split": "unassigned", "directories": [
+      {"name": "ljspeech_real", "audio_dir": "LJSpeech-1.1/wavs", "label": "bonafide", "source_corpus": "ljspeech", "source_pattern": "(LJ[0-9]+-[0-9]+)", "speaker_id": "ljspeech:single", "codec": "PCM"},
+      {"name": "ljspeech_melgan", "audio_dir": "generated_audio/ljspeech_melgan", "label": "spoof", "generator": "wavefake:melgan", "source_corpus": "ljspeech", "source_pattern": "(LJ[0-9]+-[0-9]+)(?:_gen)?", "speaker_id": "ljspeech:single", "codec": "PCM"},
+      {"name": "ljspeech_hifi_gan", "audio_dir": "generated_audio/ljspeech_hifiGAN", "label": "spoof", "generator": "wavefake:hifi_gan", "source_corpus": "ljspeech", "source_pattern": "(LJ[0-9]+-[0-9]+)(?:_gen)?", "speaker_id": "ljspeech:single", "codec": "PCM"},
+      {"name": "ljspeech_waveglow", "audio_dir": "generated_audio/ljspeech_waveglow", "label": "spoof", "generator": "wavefake:waveglow", "source_corpus": "ljspeech", "source_pattern": "(LJ[0-9]+-[0-9]+)(?:_gen)?", "speaker_id": "ljspeech:single", "codec": "PCM"}
+    ]}
+  ]
+}

@@ -1,0 +1,2 @@
+S_eval_0 LA_eval_0 - - bonafide
+S_eval_1 LA_eval_1 - A01 spoof

@@ -126,8 +126,31 @@ def main(args: argparse.Namespace) -> None:
     metric_path = model_tag / "metrics"
     os.makedirs(metric_path, exist_ok=True)
 
+    ckpt_path = model_tag / "checkpoint_last.pth"
+    start_epoch = 0
+    if ckpt_path.exists():
+        # weights_only=False: scheduler state contains numpy scalars; the
+        # checkpoint is written by this script itself
+        ckpt = torch.load(ckpt_path, map_location=device, weights_only=False)
+        model.load_state_dict(ckpt["model"])
+        optimizer.load_state_dict(ckpt["optimizer"])
+        scheduler.load_state_dict(ckpt["scheduler"])
+        start_epoch = ckpt["epoch"] + 1
+        best_dev_eer = ckpt["best_dev_eer"]
+        best_eval_eer = ckpt["best_eval_eer"]
+        best_dev_tdcf = ckpt["best_dev_tdcf"]
+        best_eval_tdcf = ckpt["best_eval_tdcf"]
+        # optimizer.load_state_dict replaces param_groups with new dicts, so
+        # rebind SWA to them; restored n_avg counts have no matching buffers
+        optimizer_swa.param_groups = optimizer.param_groups
+        for group in optimizer_swa.param_groups:
+            group["n_avg"] = 0
+            group["step_counter"] = 0
+        print("Resumed from checkpoint after epoch", ckpt["epoch"])
+
     # Training
-    for epoch in range(config["num_epochs"]):
+    epoch = start_epoch - 1
+    for epoch in range(start_epoch, config["num_epochs"]):
         print("Start training epoch{:03d}".format(epoch))
         running_loss = train_epoch(trn_loader, model, optimizer, device,
                                    scheduler, config)
@@ -179,12 +202,27 @@ def main(args: argparse.Namespace) -> None:
             n_swa_update += 1
         writer.add_scalar("best_dev_eer", best_dev_eer, epoch)
         writer.add_scalar("best_dev_tdcf", best_dev_tdcf, epoch)
+        ckpt_tmp = ckpt_path.with_suffix(".pth.tmp")
+        torch.save({
+            "epoch": epoch,
+            "model": model.state_dict(),
+            "optimizer": optimizer.state_dict(),
+            "scheduler": scheduler.state_dict(),
+            "best_dev_eer": best_dev_eer,
+            "best_eval_eer": best_eval_eer,
+            "best_dev_tdcf": best_dev_tdcf,
+            "best_eval_tdcf": best_eval_tdcf,
+        }, ckpt_tmp)
+        os.replace(ckpt_tmp, ckpt_path)
 
     print("Start final evaluation")
     epoch += 1
     if n_swa_update > 0:
         optimizer_swa.swap_swa_sgd()
-        optimizer_swa.bn_update(trn_loader, model, device=device)
+        # torchcontrib bn_update builds autograd graphs without no_grad;
+        # wrap it so the fp32 pass over the full train set fits in 8GB
+        with torch.no_grad():
+            optimizer_swa.bn_update(trn_loader, model, device=device)
     produce_evaluation_file(eval_loader, model, device, eval_score_path,
                             eval_trial_path)
     eval_eer, eval_tdcf = calculate_tDCF_EER(cm_scores_file=eval_score_path,
@@ -302,9 +340,9 @@ def produce_evaluation_file(
     score_list = []
     for batch_x, utt_id in data_loader:
         batch_x = batch_x.to(device)
-        with torch.no_grad():
+        with torch.no_grad(), torch.autocast(device_type=device, dtype=torch.bfloat16):
             _, batch_out = model(batch_x)
-            batch_score = (batch_out[:, 1]).data.cpu().numpy().ravel()
+            batch_score = (batch_out[:, 1].float()).data.cpu().numpy().ravel()
         # add outputs
         fname_list.extend(utt_id)
         score_list.extend(batch_score.tolist())
@@ -340,8 +378,10 @@ def train_epoch(
         ii += 1
         batch_x = batch_x.to(device)
         batch_y = batch_y.view(-1).type(torch.int64).to(device)
-        _, batch_out = model(batch_x, Freq_aug=str_to_bool(config["freq_aug"]))
-        batch_loss = criterion(batch_out, batch_y)
+        # bf16 keeps allocator reservation under physical VRAM on 8GB GPUs
+        with torch.autocast(device_type=device, dtype=torch.bfloat16):
+            _, batch_out = model(batch_x, Freq_aug=str_to_bool(config["freq_aug"]))
+            batch_loss = criterion(batch_out, batch_y)
         running_loss += batch_loss.item() * batch_size
         optim.zero_grad()
         batch_loss.backward()

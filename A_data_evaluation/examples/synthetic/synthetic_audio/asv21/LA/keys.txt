@@ -1,0 +1,6 @@
+S21_LA_eval_0 LA_eval_0 none loc_tx - bonafide notrim eval
+S21_LA_eval_1 LA_eval_1 none loc_tx A14 spoof notrim eval
+S21_LA_progress_0 LA_progress_0 none loc_tx - bonafide notrim progress
+S21_LA_progress_1 LA_progress_1 none loc_tx A14 spoof notrim progress
+S21_LA_hidden_0 LA_hidden_0 none loc_tx - bonafide notrim hidden
+S21_LA_hidden_1 LA_hidden_1 none loc_tx A14 spoof notrim hidden

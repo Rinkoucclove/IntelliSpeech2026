@@ -1,0 +1,2 @@
+S_train_0 LA_train_0 - - bonafide
+S_train_1 LA_train_1 - A01 spoof

@@ -1,0 +1,7 @@
+{
+  "train_generators": ["wavefake:melgan"],
+  "val_generators": ["wavefake:hifi_gan"],
+  "test_generators": ["wavefake:waveglow"],
+  "seed": 42,
+  "ratios": [0.7, 0.15, 0.15]
+}

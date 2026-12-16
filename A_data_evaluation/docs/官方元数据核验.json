@@ -1,0 +1,55 @@
+{
+  "LA": {
+    "archive_sha256": "e6eb0889404dc27d568a5a65fd7aeb9cf0538784664f0c3f2996eb9b1ea242b4",
+    "archive_md5": "f052cc2ed276745afa3b5198665d3b26",
+    "metadata_sha256": "6cc64a94d74c3c749a4ad8f5e377d0f46ed221477cfe3585996d8b550548bba8",
+    "n_rows": 181566,
+    "subset_counts": {
+      "eval": 148176,
+      "progress": 16464,
+      "hidden": 16926
+    },
+    "column_counts": {
+      "8": 181566
+    },
+    "eval_labels": {
+      "spoof": 133360,
+      "bonafide": 14816
+    },
+    "parser_status": "passed",
+    "default_selected_rows": 148176,
+    "parsed_labels": {
+      "spoof": 133360,
+      "bonafide": 14816
+    },
+    "elapsed_seconds": 0.887,
+    "audio_files_checked": false
+  },
+  "DF": {
+    "archive_sha256": "426f93e1cdaf507bf36c355c00c0567137ba1fe8bc177b17281eeae6f4d870a6",
+    "archive_md5": "dabbc5628de4fcef53036c99ac7ab93a",
+    "metadata_sha256": "70e0e7d5964562cb0166e79143f73beaeaf77ee18e799fa4156355a57006d800",
+    "n_rows": 611829,
+    "subset_counts": {
+      "progress": 59325,
+      "eval": 533928,
+      "hidden": 18576
+    },
+    "column_counts": {
+      "13": 611829
+    },
+    "eval_labels": {
+      "spoof": 519059,
+      "bonafide": 14869
+    },
+    "parser_status": "passed",
+    "default_selected_rows": 533928,
+    "parsed_labels": {
+      "spoof": 519059,
+      "bonafide": 14869
+    },
+    "elapsed_seconds": 3.445,
+    "audio_files_checked": false
+  },
+  "scope": "Official metadata parsing and default eval filtering only; no official audio or model scores verified."
+}
